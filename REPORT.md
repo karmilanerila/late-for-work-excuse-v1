@@ -124,6 +124,16 @@ Parent memutuskan opsi 2 (override gate, bangun B13 sebagai V1 "adu nasib"). Ala
 
 Build V1 (builder session ini, setelah override): main.py ditulis fresh di sesi ini (2 edit turn: tulis + revisi guard gate), local check 2 run deterministik byte-identical (114 karakter / 116 byte / 1 baris, mode 0644), README 3 badge live + footer ?ref=h379tqrk, LICENSE MIT + SPDX. Repo karmilanerila/late-for-work-excuse-v1, commit + push — lihat commit di laporan builder ke parent. STOP sebelum bundle/submit; parent re-bundle dari muse.db + submit.
 
+## BUILD RECORD — V1 SELESAI (3 Des 2026, ~22:40 WIB)
+
+- Commit: 1d3236e744367695992264e6b32f09168fa6e52b (HEAD:main, root commit; repo dibuat setelah opening 21:46 WIB 3 Des — repo_created_after_open aman).
+- Catatan: pembuatan repo GitHub sempat kena secondary rate limit ("created too many repositories, too quickly") pada percobaan pertama 22:3x WIB; retry setelah ~5 menit berhasil. Tidak ada freshness.json di repo (jalur --repo-url, tanpa kit init).
+- Push: main → origin/main, terverifikasi.
+- About terverifikasi via `gh repo view`: homepageUrl https://make.fun/c/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40, topic makefun, description terisi.
+- Local check: 2 run MAKEFUN_OUTPUT_DIR terpisah → byte-identical; entry.txt 114 karakter / 116 byte / 1 baris, mode 0644; py_compile OK; guard gate 1–120 + single-line assert di main.py.
+- Isi repo: main.py + README.md + LICENSE + REPORT.md (tanpa kit/, comp.json, req.json, freshness.json).
+- STOP sebelum bundle/submit sesuai brief — parent re-bundle dari muse.db + submit dengan --keypair ~/workspace/makefun/makefun-keypair.json + --title.
+
 ## Yang parent perlu putuskan
 
 1. Terima NO CANDIDATE untuk V1 (rekomendasi builder — gate yang parent tulis sendiri), atau
